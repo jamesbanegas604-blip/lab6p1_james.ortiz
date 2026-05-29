@@ -24,6 +24,7 @@ public class Lab6p1_jamesOrtiz {
                    ejercicio1();
                     break;
                 case 2:
+                    ejercicio2();
                     break;
                 case 3: 
                     break;
@@ -93,7 +94,30 @@ public class Lab6p1_jamesOrtiz {
         System.out.println("cantidad total de paso: "+pasos);
     }
     public static void ejercicio2(){
-        
+        int [] arreglo = new int [10];
+        for (int i = 0; i<arreglo.length;i++){
+            arreglo [i] = 1 + ram.nextInt(50);
+        }
+        System.out.println("Arreglo original");
+           for (int i = 0; i<arreglo.length;i++){
+            System.out.print("["+arreglo[i]+"}");
+        }
+        System.out.println();
+        System.out.println(" Ingrese el indice DESDE: ");
+        int des = sc.nextInt();
+        System.out.println(" Ingrese el indice HASTA ");
+        int has = sc.nextInt();
+        int tam = has-des;
+        int [] subar = new int [tam];
+        int j = 0;
+        for (int i = des; i<has;i++){
+            subar[j]=arreglo[i];
+            j++;
+        }
+        System.out.println("Subarreglo generado");
+         for (int i = 0; i<subar.length;i++){
+            System.out.print("["+subar[i]+"}");
+        }
     }
     
 }
